@@ -3,7 +3,7 @@
 
 package:
   name: r-polysat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 805c8c7b467cae072f11b7a8a85a8351cafc5ec49548226cf83024e5bdf0ed3a
 
 build:
-  number: 6
+  number: 7
   rpaths:
     - lib/R/lib/
     - lib/
